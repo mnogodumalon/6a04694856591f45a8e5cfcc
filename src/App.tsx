@@ -6,7 +6,6 @@ import { ErrorBoundary } from '@/components/ErrorBoundary';
 import { ErrorBusProvider } from '@/components/ErrorBus';
 import { Layout } from '@/components/Layout';
 import DashboardOverview from '@/pages/DashboardOverview';
-import { WorkflowPlaceholders } from '@/components/WorkflowPlaceholders';
 import AdminPage from '@/pages/AdminPage';
 import ReiseverwaltungPage from '@/pages/ReiseverwaltungPage';
 import BudgetkategorienPage from '@/pages/BudgetkategorienPage';
@@ -17,6 +16,8 @@ import PublicFormAusgabenerfassung from '@/pages/public/PublicForm_Ausgabenerfas
 // <public:imports>
 // </public:imports>
 // <custom:imports>
+const ReisePlanenPage = lazy(() => import('@/pages/intents/ReisePlanenPage'));
+const AusgabenErfassenPage = lazy(() => import('@/pages/intents/AusgabenErfassenPage'));
 // </custom:imports>
 
 export default function App() {
@@ -32,12 +33,14 @@ export default function App() {
               {/* <public:routes> */}
               {/* </public:routes> */}
               <Route element={<Layout />}>
-                <Route index element={<><div className="mb-8"><WorkflowPlaceholders /></div><DashboardOverview /></>} />
+                <Route index element={<DashboardOverview />} />
                 <Route path="reiseverwaltung" element={<ReiseverwaltungPage />} />
                 <Route path="budgetkategorien" element={<BudgetkategorienPage />} />
                 <Route path="ausgabenerfassung" element={<AusgabenerfassungPage />} />
                 <Route path="admin" element={<AdminPage />} />
                 {/* <custom:routes> */}
+                <Route path="intents/reise-planen" element={<Suspense fallback={null}><ReisePlanenPage /></Suspense>} />
+                <Route path="intents/ausgaben-erfassen" element={<Suspense fallback={null}><AusgabenErfassenPage /></Suspense>} />
                 {/* </custom:routes> */}
               </Route>
             </Routes>

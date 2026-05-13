@@ -91,6 +91,26 @@ export default function DashboardOverview() {
 
   return (
     <div className="space-y-6">
+      {/* Workflow-Navigation */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <a href="#/intents/reise-planen" className="bg-card border border-border rounded-xl p-4 shadow-sm hover:shadow-md transition-shadow flex items-center gap-4 border-l-4 border-l-primary min-w-0 overflow-hidden">
+          <IconPlane size={22} className="text-primary shrink-0" stroke={1.5} />
+          <div className="min-w-0 flex-1">
+            <p className="font-semibold text-foreground truncate">Reise planen</p>
+            <p className="text-xs text-muted-foreground truncate">Neue Reise anlegen & Budgetkategorien definieren</p>
+          </div>
+          <IconChevronRight size={18} className="text-muted-foreground shrink-0" />
+        </a>
+        <a href="#/intents/ausgaben-erfassen" className="bg-card border border-border rounded-xl p-4 shadow-sm hover:shadow-md transition-shadow flex items-center gap-4 border-l-4 border-l-primary min-w-0 overflow-hidden">
+          <IconReceipt size={22} className="text-primary shrink-0" stroke={1.5} />
+          <div className="min-w-0 flex-1">
+            <p className="font-semibold text-foreground truncate">Ausgaben erfassen</p>
+            <p className="text-xs text-muted-foreground truncate">Ausgaben buchen & Budget live verfolgen</p>
+          </div>
+          <IconChevronRight size={18} className="text-muted-foreground shrink-0" />
+        </a>
+      </div>
+
       {/* Header */}
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
