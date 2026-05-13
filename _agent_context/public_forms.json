@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "reiseverwaltung",
+      "app_id": "6a04691e3d07716c6a3b4879",
+      "path": "/rest/apps/6a04691e3d07716c6a3b4879/records",
+      "allowed_fields": [
+        "reisename",
+        "reiseziel",
+        "startdatum",
+        "enddatum",
+        "gesamtbudget",
+        "waehrung",
+        "notizen"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Reiseverwaltung — Formular"
+    },
+    {
+      "entity": "budgetkategorien",
+      "app_id": "6a046927c3e0d03c809f48ca",
+      "path": "/rest/apps/6a046927c3e0d03c809f48ca/records",
+      "allowed_fields": [
+        "kategoriename",
+        "benutzerdefinierte_kategorie",
+        "geplantes_budget",
+        "kategorie_notizen"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Budgetkategorien — Formular"
+    },
+    {
+      "entity": "ausgabenerfassung",
+      "app_id": "6a046928777675df31e758b6",
+      "path": "/rest/apps/6a046928777675df31e758b6/records",
+      "allowed_fields": [
+        "ausgabedatum",
+        "beschreibung",
+        "betrag",
+        "zahlungsmethode",
+        "ausgabe_notizen"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Ausgabenerfassung — Formular"
+    }
+  ]
+}

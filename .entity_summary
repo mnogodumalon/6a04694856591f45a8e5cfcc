@@ -1,0 +1,6 @@
+- Reiseverwaltung (reiseverwaltung): reisename[string/text], reiseziel[string/text], startdatum[date/date], enddatum[date/date], gesamtbudget[number], waehrung[lookup/select], notizen[string/textarea]
+- Budgetkategorien (budgetkategorien): kategoriename[lookup/select], benutzerdefinierte_kategorie[string/text], geplantes_budget[number], kategorie_notizen[string/textarea], reise_ref[applookup/select]
+  → reise_ref links to app_id 6a04691e3d07716c6a3b4879
+- Ausgabenerfassung (ausgabenerfassung): kategorie_ausgabe_ref[applookup/select], ausgabedatum[date/date], reise_ausgabe_ref[applookup/select], beschreibung[string/text], betrag[number], zahlungsmethode[lookup/select], beleg[file], ausgabe_notizen[string/textarea]
+  → kategorie_ausgabe_ref links to app_id 6a046927c3e0d03c809f48ca
+  → reise_ausgabe_ref links to app_id 6a04691e3d07716c6a3b4879
